@@ -1,4 +1,4 @@
-# mcp-ratchet — DO-330 Tool Qualification Study
+# mcp-ratchet: DO-330 Tool Qualification Study
 
 A worked example of taking a real AI-adjacent tool through the DO-330 tool
 qualification process: what role it plays in a DO-178C activity, whether it
@@ -7,7 +7,7 @@ Operational Requirements are, how you would verify them, and an honest verdict
 on how far the qualification actually goes.
 
 The tool under study is [**mcp-ratchet**](https://github.com/YashRao10/mcp-ratchet)
-— a security scanner and runtime drift monitor for MCP (Model Context
+- a security scanner and runtime drift monitor for MCP (Model Context
 Protocol) servers. This study looks specifically at its **deterministic
 tool-surface drift-detection function** used as a configuration-integrity
 control for a separately-qualified AI verification tool.
@@ -19,7 +19,7 @@ verification tool, that assistant needs DO-330 qualification. A documented
 hazard for MCP tools is that a server's advertised tool definitions can change
 after a human approved them. A drift monitor that fingerprints the qualified
 tool's interface and detects any post-approval change is a natural
-configuration-integrity control — but if its "no drift" output is credited,
+configuration-integrity control, but if its "no drift" output is credited,
 the monitor itself comes into scope for qualification. This study works that
 question end to end. There is very little public material on qualifying
 anything in the AI toolchain under DO-330.
@@ -54,14 +54,14 @@ citable copy.
 
 ## Related material
 
-[`EASA-ISSUE-03-CROSSREF.md`](EASA-ISSUE-03-CROSSREF.md) — a working memo
+[`EASA-ISSUE-03-CROSSREF.md`](EASA-ISSUE-03-CROSSREF.md), a working memo
 (2026-09-12, not part of the five-document set) checking this study's premise
 against EASA's Proposed Issue 03 AI Concept Paper (published 2026-06-03,
 still in public comment). Kept deliberately separate from MR-TQ-001..005:
 MR-TQ-005 states outright that it "introduces no new analysis," and this
 memo is new analysis against a source none of the five documents cite. Short
 version: Issue 03 anticipates reusing ED-215/DO-330 for AI-based tools used
-by approved organisations, which is close to this study's exact premise —
+by approved organisations, which is close to this study's exact premise,
 but a hazard classification for the credited AI assistant, in EASA's own
 risk-based framework, has not been argued here, so treat this as
 "compatible in principle," not as an extension of the verdict.
@@ -72,4 +72,4 @@ This study does not reproduce the paywalled RTCA DO-330 text, and does not
 assert specific per-TQL objective counts from its tables. TQL-determination
 criteria are cited from named secondary sources. Where the standard's exact
 content is needed and not independently confirmable, the study says so rather
-than guessing — the same discipline used in the sibling `AAS-TQ-002` study.
+than guessing, the same discipline used in the sibling `AAS-TQ-002` study.
